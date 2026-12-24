@@ -1,0 +1,9 @@
+{
+  "baseline": {
+    "min_inliers": 8
+  },
+  "proposed": {
+    "min_inliers": 10,
+    "colour_w": 40.0
+  }
+}

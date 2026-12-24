@@ -1,0 +1,301 @@
+file_name,split,scene,num_notes,notes,total_RM,roboflow_file
+IMG_2506.jpg,test,restaurant_flowers,1,RM 20,20,train/IMG_2506_jpeg.rf.af9438e1d9d785e0aa870870bfffa73f.jpg
+IMG_2513.jpg,test,restaurant_flowers,1,RM 20,20,train/IMG_2513_jpeg.rf.923aad19121e9a5b4af44305ce8d5d42.jpg
+IMG_2523.jpg,test,restaurant_flowers,1,RM 10,10,train/IMG_2523_jpeg.rf.587ca7da96a17c03ea3c67f2504d0725.jpg
+IMG_2539.jpg,test,restaurant_flowers,1,RM 10,10,train/IMG_2539_jpeg.rf.0ab2c160e9c2c8ae73fda5d5ce8399b7.jpg
+IMG_2552.jpg,test,restaurant_flowers,1,RM 100,100,test/IMG_2552_jpeg.rf.cfc1ca5491a251d1c85128bd283c43c8.jpg
+IMG_2565.jpg,test,restaurant_flowers,1,RM 100,100,train/IMG_2565_jpeg.rf.c5610c18e35510bc27cb9a1922124073.jpg
+IMG_2582.jpg,test,restaurant_flowers,1,RM 100,100,valid/IMG_2582_jpeg.rf.e1c3faee6d677a098c3e1448b2799120.jpg
+IMG_2590.jpg,test,restaurant_flowers,1,RM 100,100,train/IMG_2590_jpeg.rf.5ac0c500cdc194efce6228542deb5b54.jpg
+IMG_2608.jpg,test,restaurant_flowers,1,RM 50,50,test/IMG_2608_jpeg.rf.6fecd3d888eef3a463cfc1b8c043d5e0.jpg
+IMG_2616.jpg,test,restaurant_flowers,1,RM 50,50,train/IMG_2616_jpeg.rf.407070d6f81184a4757bf84b23edd3ea.jpg
+IMG_2635.jpg,test,restaurant_flowers,1,RM 20,20,train/IMG_2635_jpeg.rf.5ec23aa262988227a87240af44c7ad12.jpg
+IMG_2659.jpg,test,restaurant_flowers,1,RM 1,1,train/IMG_2659_jpeg.rf.820d5074244c8f81957f21c339b3dbc6.jpg
+IMG_2673.jpg,test,restaurant_flowers,1,RM 5,5,train/IMG_2673_jpeg.rf.0f80ef594ff1d88690e2c1e472e00cd0.jpg
+IMG_3050.jpg,test,dark_table_carpet,1,RM 50,50,train/IMG_3050_jpeg.rf.2b9e8680d044f740a421438aeb3f9504.jpg
+IMG_3060.jpg,test,dark_table_carpet,1,RM 5,5,train/IMG_3060_jpeg.rf.b4af021428de30cc6c6d284749543e73.jpg
+IMG_3069.jpg,test,dark_table_carpet,1,RM 5,5,train/IMG_3069_jpeg.rf.4bd2e45cee03e79d07d3cc5a1d6f2ea5.jpg
+IMG_3077.jpg,test,dark_table_carpet,1,RM 1,1,train/IMG_3077_jpeg.rf.6a36a315b394825111783b6dd3e558a1.jpg
+IMG_3091.jpg,test,dark_table_carpet,1,RM 10,10,valid/IMG_3091_jpeg.rf.e8bcc75a028a2aa02cbfb8d55c886723.jpg
+IMG_3111.jpg,test,dark_table_carpet,1,RM 20,20,test/IMG_3111_jpeg.rf.cdeb31abbf54abb79876df07fed0f798.jpg
+IMG_3123.jpg,test,dark_table_carpet,1,RM 100,100,train/IMG_3123_jpeg.rf.8291df447ea0ac30bbf739ab785d5487.jpg
+IMG_3126.jpg,test,dark_table_carpet,2,RM 5 + RM 50,55,train/IMG_3126_jpeg.rf.4f2ddea41715dc78ca2ea38ca40fb0f3.jpg
+IMG_3129.jpg,test,dark_table_carpet,2,RM 5 + RM 50,55,train/IMG_3129_jpeg.rf.07979112fe1671b7a96ba20588666099.jpg
+IMG_3130.jpg,test,dark_table_carpet,2,RM 5 + RM 50,55,train/IMG_3130_jpeg.rf.deb933f703f20dd355716c836fea685f.jpg
+IMG_3169.jpg,test,dark_table_carpet,1,RM 5,5,train/IMG_3169_jpeg.rf.3481c3697e40e90fa67f36d58480842c.jpg
+IMG_3170.jpg,test,dark_table_carpet,2,RM 10 + RM 20,30,valid/IMG_3170_jpeg.rf.0c426f1fdb663a9ad45f81aa41dca2a0.jpg
+IMG_3175.jpg,test,dark_table_carpet,2,RM 10 + RM 20,30,train/IMG_3175_jpeg.rf.230265c0475e937ef4fe303dee4bdbde.jpg
+IMG_3177.jpg,test,dark_table_carpet,2,RM 10 + RM 20,30,train/IMG_3177_jpeg.rf.92458c3db33eb8b61420dfd2c89cfb7d.jpg
+IMG_3188.jpg,test,dark_table_carpet,1,RM 100,100,train/IMG_3188_jpeg.rf.00255391dd2197db585bff0936b87504.jpg
+IMG_3190.jpg,test,dark_table_carpet,1,RM 100,100,train/IMG_3190_jpeg.rf.07e581e8095ef86862159d7f0510654e.jpg
+IMG_3394.jpg,test,flower_painting,1,RM 1,1,valid/IMG_3394_jpeg.rf.e66f31d6169d2bdabe69d5a06597d722.jpg
+IMG_3415.jpg,test,flower_painting,1,RM 50,50,train/IMG_3415_jpeg.rf.0ea1c6f38f57b677cc980108e637bee0.jpg
+IMG_3420.jpg,test,flower_painting,1,RM 1,1,train/IMG_3420_jpeg.rf.c4bc83b3e8df31edbc4ea6f9073302b4.jpg
+IMG_3425.jpg,test,flower_painting,1,RM 1,1,train/IMG_3425_jpeg.rf.9edf3fccc05cfa698b126b9d5fc1128f.jpg
+IMG_3426.jpg,test,flower_painting,2,RM 1 + RM 50,51,train/IMG_3426_jpeg.rf.307d4a7b52079bdf58a809cd2631cec8.jpg
+IMG_3428.jpg,test,flower_painting,2,RM 1 + RM 50,51,train/IMG_3428_jpeg.rf.5a1814ed36008ad1cb9043d9b9f60aa4.jpg
+IMG_3429.jpg,test,flower_painting,2,RM 1 + RM 50,51,train/IMG_3429_jpeg.rf.dbbbb569118c898961156fa73f8b75a1.jpg
+IMG_3430.jpg,test,flower_painting,1,RM 100,100,train/IMG_3430_jpeg.rf.38791092dac7fc7d3d56659843880273.jpg
+IMG_3438.jpg,test,flower_painting,2,RM 50 + RM 100,150,train/IMG_3438_jpeg.rf.a919fa09deb3796ad8445933c46d0930.jpg
+IMG_3440.jpg,test,flower_painting,2,RM 50 + RM 100,150,train/IMG_3440_jpeg.rf.45084564c5452f579a9624b86ff79b4a.jpg
+IMG_3441.jpg,test,flower_painting,2,RM 50 + RM 100,150,train/IMG_3441_jpeg.rf.4ae03f085bac62d52e23db7109a68d9d.jpg
+IMG_3447.jpg,test,flower_painting,1,RM 20,20,train/IMG_3447_jpeg.rf.0231842821e623871d69cba692d078f1.jpg
+IMG_3453.jpg,test,flower_painting,1,RM 10,10,train/IMG_3453_jpeg.rf.a299c21aff5823306bcc2f4e2a27ad18.jpg
+IMG_3456.jpg,test,flower_painting,2,RM 10 + RM 20,30,train/IMG_3456_jpeg.rf.035df0b833b105828e4fbba848f31a34.jpg
+IMG_3458.jpg,test,flower_painting,2,RM 10 + RM 20,30,train/IMG_3458_jpeg.rf.399b8ef37877b3ae89289aa04f2857d4.jpg
+IMG_3459.jpg,test,flower_painting,2,RM 10 + RM 20,30,train/IMG_3459_jpeg.rf.977c190afffa59c7712a524f1a368a8d.jpg
+IMG_3468.jpg,test,flower_painting,2,RM 5 + RM 50,55,test/IMG_3468_jpeg.rf.ba0ce15f9c0bf36fe2b0137d2f59dcf2.jpg
+IMG_3469.jpg,test,flower_painting,2,RM 5 + RM 50,55,train/IMG_3469_jpeg.rf.0a82b6e3eccb22b5fbf9e5f37d42846e.jpg
+IMG_3471.jpg,test,flower_painting,2,RM 5 + RM 50,55,test/IMG_3471_jpeg.rf.c50645d7779bd50b08054f166a49373d.jpg
+IMG_3473.jpg,test,flower_painting,2,RM 5 + RM 50,55,train/IMG_3473_jpeg.rf.665213674e888ef39f556ebf054b3573.jpg
+IMG_3475.jpg,test,flower_painting,2,RM 5 + RM 50,55,train/IMG_3475_jpeg.rf.df027677f5bcac51c3fa57725d2ad694.jpg
+IMG_3478.jpg,test,dark_table_carpet,1,RM 5,5,train/IMG_3478_jpeg.rf.1fb20779e8abb8da32c88a67a6d48404.jpg
+IMG_3481.jpg,test,dark_table_carpet,2,RM 10 + RM 20,30,train/IMG_3481_jpeg.rf.fba30aa331a15c9556f07c784d502cc0.jpg
+IMG_3482.jpg,test,dark_table_carpet,2,RM 10 + RM 20,30,valid/IMG_3482_jpeg.rf.4d0de826542f2f95bdc2d12b0f449691.jpg
+IMG_3555.jpg,test,supermarket,1,RM 100,100,train/IMG_3555_jpeg.rf.16e7131d2ef6c5ff535dc46b1e4ea8ee.jpg
+IMG_3576.jpg,test,supermarket,1,RM 100,100,train/IMG_3576_jpeg.rf.3315d31a34054c75383860ffd00c34ee.jpg
+IMG_3583.jpg,test,supermarket,1,RM 50,50,train/IMG_3583_jpeg.rf.613d3e9574af1848d5ababfce36783a9.jpg
+IMG_3607.jpg,test,supermarket,1,RM 5,5,train/IMG_3607_jpeg.rf.0d97e37500385a149983749bba968c44.jpg
+IMG_3639.jpg,test,supermarket,1,RM 1,1,train/IMG_3639_jpeg.rf.6301b837833b5be05c8f9b7bdf698e49.jpg
+IMG_3652.jpg,test,supermarket,1,RM 10,10,train/IMG_3652_jpeg.rf.3b046df1316b667c0c8674f871218c26.jpg
+IMG_3660.jpg,test,supermarket,1,RM 20,20,train/IMG_3660_jpeg.rf.7cd545bd33012493a7259b3e4ba19d12.jpg
+IMG_3696.jpg,test,fur_rug,1,RM 100,100,train/IMG_3696_jpeg.rf.1d05c9f02d8a77103e4abffa449c11a3.jpg
+IMG_3708.jpg,test,fur_rug,1,RM 100,100,train/IMG_3708_jpeg.rf.72e663393c4f3cfdffb7ff7cbcf05348.jpg
+IMG_3735.jpg,test,fur_rug,1,RM 1,1,train/IMG_3735_jpeg.rf.0b12bb1a171d74c6c2cc4237e0812a52.jpg
+IMG_3745.jpg,test,fur_rug,1,RM 50,50,train/IMG_3745_jpeg.rf.47965a3ca89be2a0cf0b1987fe3be8b0.jpg
+IMG_3749.jpg,test,fur_rug,1,RM 1,1,valid/IMG_3749_jpeg.rf.9c0e7a58e3e185fbec0e674aacc4403b.jpg
+IMG_3755.jpg,test,fur_rug,2,RM 1 + RM 50,51,train/IMG_3755_jpeg.rf.3f912e4646f0f22082c8bd4ebbf2d059.jpg
+IMG_3757.jpg,test,fur_rug,2,RM 1 + RM 50,51,train/IMG_3757_jpeg.rf.cfe7c97ce9f5894cd062106db70fd401.jpg
+IMG_3758.jpg,test,fur_rug,2,RM 1 + RM 50,51,train/IMG_3758_jpeg.rf.131f2e5cceb271fe5ac47982d6ef15ef.jpg
+IMG_3760.jpg,test,fur_rug,2,RM 50 + RM 100,150,train/IMG_3760_jpeg.rf.6d4c215bd64a79f5ca4e3161948b9f3e.jpg
+IMG_3761.jpg,test,fur_rug,2,RM 50 + RM 100,150,train/IMG_3761_jpeg.rf.931ca20cc39e13710aed770e5e2d9e32.jpg
+IMG_3763.jpg,test,fur_rug,2,RM 50 + RM 100,150,train/IMG_3763_jpeg.rf.a4edeb41e7fc1be3eaafcd868948b7a1.jpg
+IMG_3777.jpg,test,fur_rug,1,RM 20,20,train/IMG_3777_jpeg.rf.86cb71ce97e6dfd85b0810f149330474.jpg
+IMG_3790.jpg,test,fur_rug,1,RM 10,10,train/IMG_3790_jpeg.rf.60adba891697648049abcbfc09be2ea8.jpg
+IMG_3804.jpg,test,fur_rug,2,RM 10 + RM 20,30,train/IMG_3804_jpeg.rf.196d7077c0cb447d1716b4cc331ec093.jpg
+IMG_3805.jpg,test,fur_rug,2,RM 10 + RM 20,30,train/IMG_3805_jpeg.rf.2236af8d8cf1317d6c38d406ac5ce14b.jpg
+IMG_3807.jpg,test,fur_rug,2,RM 10 + RM 20,30,train/IMG_3807_jpeg.rf.b2566ec5815caad0ca10e5d633dcf429.jpg
+IMG_3814.jpg,test,fur_rug,1,RM 5,5,train/IMG_3814_jpeg.rf.6de6c311cd14df231505673545769731.jpg
+IMG_3825.jpg,test,fur_rug,1,RM 5,5,train/IMG_3825_jpeg.rf.db0b1ef7fdeeb7f75f39311f96042691.jpg
+IMG_3826.jpg,test,fur_rug,2,RM 5 + RM 50,55,train/IMG_3826_jpeg.rf.ed4268037e21471d535c92ab2e73eb8d.jpg
+IMG_3827.jpg,test,fur_rug,2,RM 5 + RM 50,55,test/IMG_3827_jpeg.rf.c1fa720a4ceded5702b455a498315561.jpg
+IMG_3829.jpg,test,fur_rug,2,RM 5 + RM 50,55,train/IMG_3829_jpeg.rf.98e4e6a65cc1be97c095fc10ec8953e3.jpg
+IMG_3830.jpg,test,fur_rug,2,RM 5 + RM 50,55,train/IMG_3830_jpeg.rf.b482a956d6ebbddd10519a16248e00a6.jpg
+IMG_3833.jpg,test,fur_rug,2,RM 5 + RM 50,55,train/IMG_3833_jpeg.rf.94d0d7c10655ade10e38a9ae37eaa754.jpg
+IMG_4751.jpg,test,cafe,2,RM 5 + RM 20,25,valid/IMG_4751_JPG.rf.2f208c41c09dce5f0ffbbfadfbadcfa5.jpg
+IMG_4754.jpg,test,cafe,3,RM 5 + RM 10 + RM 20,35,train/IMG_4754_JPG.rf.4ab21e34304063dbe6211cfc52abacc8.jpg
+IMG_4759.jpg,test,cafe,2,RM 5 + RM 10,15,train/IMG_4759_JPG.rf.4866c64c15dd6feb7ac95ecad70a17df.jpg
+IMG_4762.jpg,test,cafe,1,RM 1,1,valid/IMG_4762_JPG.rf.5cf82bdb38d40626bb805983209662b7.jpg
+IMG_4765.jpg,test,cafe,1,RM 5,5,test/IMG_4765_JPG.rf.826090e67ff657d57240c8ec7a0b409d.jpg
+IMG_4962.jpg,test,bedroom,1,RM 100,100,train/IMG_4962_jpeg.rf.e694792193bd45645a1fc8a58d18e0bb.jpg
+IMG_4989.jpg,test,bedroom,1,RM 50,50,train/IMG_4989_jpeg.rf.453076c9a21be31061de9050bdc0e952.jpg
+IMG_5002.jpg,test,bedroom,1,RM 10,10,train/IMG_5002_jpeg.rf.9badbbe2eb5f529410a7f3abda7de0e6.jpg
+IMG_5014.jpg,test,bedroom,1,RM 20,20,train/IMG_5014_jpeg.rf.f2f20434bfe6c357ede1a15aa9b76d16.jpg
+IMG_5025.jpg,test,bedroom,1,RM 1,1,train/IMG_5025_jpeg.rf.923d569650d6a543e0ba3e4870a89274.jpg
+IMG_5039.jpg,test,bedroom,1,RM 5,5,train/IMG_5039_jpeg.rf.69d9b634c89d626c69c587a5d2bb8882.jpg
+IMG_5041.jpg,test,bedroom,2,RM 10 + RM 20,30,train/IMG_5041_jpeg.rf.e4df4f34265a4a5762b57b52d43f04cd.jpg
+IMG_5042.jpg,test,bedroom,2,RM 10 + RM 20,30,train/IMG_5042_jpeg.rf.63d88f2dacad1d63a5881594383d64df.jpg
+IMG_5060.jpg,test,bedroom,1,RM 100,100,train/IMG_5060_jpeg.rf.c5da8dfb89e95e71b33193b11af8fe9d.jpg
+IMG_5071.jpg,test,bedroom,1,RM 100,100,train/IMG_5071_jpeg.rf.e7ee4b0eb9c60ac1f53d30d5267d6af4.jpg
+IMG_5107.jpg,test,bedroom,1,RM 1,1,train/IMG_5107_jpeg.rf.bc92768cbff2eb1f0b9564a46cf64fc5.jpg
+IMG_5333.jpg,test,roadside,1,RM 1,1,train/IMG_5333_jpeg.rf.cac78e497dc217d4cc155baf4258753b.jpg
+IMG_5342.jpg,test,roadside,1,RM 20,20,train/IMG_5342_jpeg.rf.a4eacdbbdccde943d5124c2da3e119e5.jpg
+IMG_5353.jpg,test,roadside,1,RM 50,50,train/IMG_5353_jpeg.rf.cc20475593aa27c39aa6b46375ad834a.jpg
+IMG_5362.jpg,test,riverside_lawn,1,RM 100,100,train/IMG_5362_jpeg.rf.06c4f0ef5d82ce85fd072145e7102ffe.jpg
+IMG_5367.jpg,test,riverside_lawn,1,RM 100,100,train/IMG_5367_jpeg.rf.5bea194bfcc0aef7db630131978323d9.jpg
+IMG_5391.jpg,test,riverside_lawn,1,RM 20,20,train/IMG_5391_jpeg.rf.8b1c50b580fa9a339faa6c56f6d2c5b7.jpg
+IMG_5409.jpg,test,riverside_lawn,2,RM 20 + RM 100,120,train/IMG_5409_jpeg.rf.a800d8cbd24189d8b9785244615ae3ba.jpg
+IMG_5412.jpg,test,riverside_lawn,1,RM 20,20,train/IMG_5412_jpeg.rf.5a9f5032d5e78bd9c7aa04f791aad48f.jpg
+IMG_5428.jpg,test,riverside_lawn,1,RM 10,10,train/IMG_5428_jpeg.rf.3670bad4fed13091b8d73aff8fbce46f.jpg
+IMG_5437.jpg,test,riverside_lawn,1,RM 1,1,train/IMG_5437_jpeg.rf.745b62efdc0d9c4efc21a37cb97151e1.jpg
+IMG_5445.jpg,test,riverside_lawn,1,RM 1,1,train/IMG_5445_jpeg.rf.bf72ae21d4627d7ac4c5dc91c13447aa.jpg
+IMG_5446.jpg,test,riverside_lawn,1,RM 5,5,train/IMG_5446_jpeg.rf.099c821b329b0ad46a0b0cbc4faef5de.jpg
+IMG_5910.jpg,test,food_court,1,RM 20,20,train/IMG_5910_jpeg.rf.f890a42d0e17ea128b45100a646a40e5.jpg
+IMG_5951.jpg,test,food_court,1,RM 1,1,train/IMG_5951_jpeg.rf.015b76656bcf70a0fdff52a07aa8bbe7.jpg
+IMG_5959.jpg,test,food_court,1,RM 100,100,train/IMG_5959_jpeg.rf.34e0fe823e7800b8c4e07b4237867101.jpg
+IMG_5978.jpg,test,food_court,1,RM 5,5,train/IMG_5978_jpeg.rf.857f6b4a9ea824a18f83f6606704f316.jpg
+IMG_5985.jpg,test,food_court,1,RM 5,5,train/IMG_5985_jpeg.rf.25e7ecd2c97fd439659ec7bc215e00f5.jpg
+IMG_5990.jpg,test,food_court,1,RM 10,10,train/IMG_5990_jpeg.rf.78b580fd74404205df560695f2db31e8.jpg
+IMG_6009.jpg,test,food_court,1,RM 20,20,train/IMG_6009_jpeg.rf.58808a1ba9c0fffbff593dc3beddfc78.jpg
+IMG_6015.jpg,test,food_court,1,RM 100,100,train/IMG_6015_jpeg.rf.a6a2df2c8fd21bfbc27bce7c0c5872d7.jpg
+IMG_6055.jpg,test,blue_chairs,1,RM 10,10,train/IMG_6055_jpeg.rf.d79e152716c891350c3ddeba54ab76da.jpg
+IMG_6068.jpg,test,blue_chairs,1,RM 10,10,train/IMG_6068_jpeg.rf.48a2f33ea69090e2708bae1699fe1e71.jpg
+IMG_6076.jpg,test,blue_chairs,1,RM 100,100,train/IMG_6076_jpeg.rf.384dfff2cc5ce1f4611269c26ead54aa.jpg
+IMG_6092.jpg,test,blue_chairs,1,RM 20,20,train/IMG_6092_jpeg.rf.3b13d858390977a75421dd81e1e6a884.jpg
+IMG_6103.jpg,test,blue_chairs,1,RM 5,5,train/IMG_6103_jpeg.rf.5434cecf3b09bdb515ae9177be27648e.jpg
+IMG_6116.jpg,test,blue_chairs,1,RM 1,1,train/IMG_6116_jpeg.rf.cbd7e6eed32f1bc2ebf737e2441d38bc.jpg
+IMG_6121.jpg,test,blue_chairs,1,RM 1,1,train/IMG_6121_jpeg.rf.21305c9bc79a098a828a214acba2e026.jpg
+IMG_6128.jpg,test,patterned_floor,1,RM 1,1,train/IMG_6128_jpeg.rf.a47306d6147386c7f7916c23ed846e9b.jpg
+IMG_6180.jpg,test,patterned_floor,1,RM 100,100,train/IMG_6180_jpeg.rf.db0f9fd20c62512cf7076746dd024fcb.jpg
+IMG_6206.jpg,test,patterned_floor,1,RM 50,50,train/IMG_6206_jpeg.rf.f902a9a53b24d8eea1f2b8226bea8bb3.jpg
+IMG_6348.jpg,test,patterned_floor,1,RM 50,50,test/IMG_6348_jpeg.rf.a791e8af190184cd5fb4c035f11e5e7e.jpg
+IMG_6662.jpg,test,car_interior,1,RM 100,100,valid/IMG_6662_jpeg.rf.5673dc0ff7eeae84d285da9e7caa0f3c.jpg
+IMG_6682.jpg,test,car_interior,1,RM 100,100,test/IMG_6682_jpeg.rf.d300747a7ff1ee8c004ca104dba07b19.jpg
+IMG_6694.jpg,test,car_interior,1,RM 20,20,valid/IMG_6694_jpeg.rf.ceae0f0da96551cd3ed63e75fd714351.jpg
+IMG_6699.jpg,test,car_interior,1,RM 20,20,valid/IMG_6699_jpeg.rf.aa9f4829c60155dce958fad9ae1294fa.jpg
+IMG_6716.jpg,test,car_interior,1,RM 10,10,test/IMG_6716_jpeg.rf.1146783413c4ec11f5e2d4779ec5d75b.jpg
+IMG_6734.jpg,test,car_interior,1,RM 10,10,train/IMG_6734_jpeg.rf.5993cd4ff29749e0099abf33d24c8ea5.jpg
+IMG_6760.jpg,test,car_interior,1,RM 5,5,valid/IMG_6760_jpeg.rf.cb989552a743fa9770d0e1945df83595.jpg
+IMG_6774.jpg,test,car_interior,1,RM 1,1,test/IMG_6774_jpeg.rf.1af406ca6181f795503e69b77fea26dc.jpg
+IMG_6780.jpg,test,car_interior,1,RM 1,1,valid/IMG_6780_jpeg.rf.b59e708c44a3cd0ef7668f0fe81c004c.jpg
+IMG_6803.jpg,test,sofa,1,RM 100,100,valid/IMG_6803_jpeg.rf.d99ccbf35971326a24288ebf6c7a4775.jpg
+IMG_6819.jpg,test,sofa,1,RM 100,100,valid/IMG_6819_jpeg.rf.cebe0d3f8b8aeb14259adbdc3cef4839.jpg
+IMG_6834.jpg,test,sofa,1,RM 1,1,valid/IMG_6834_jpeg.rf.5478992c8a4372612fdf1695ff4c2e99.jpg
+IMG_6847.jpg,test,sofa,1,RM 1,1,test/IMG_6847_jpeg.rf.0b0defe1179b4030d15e87e3fd734bd0.jpg
+IMG_6863.jpg,test,sofa,1,RM 5,5,valid/IMG_6863_jpeg.rf.0d6c7f6f02af7a8d5de1c374a6ba17ac.jpg
+IMG_6900.jpg,test,sofa,1,RM 20,20,valid/IMG_6900_jpeg.rf.42183c5ca2177af14b5779c7bfea732e.jpg
+IMG_6912.jpg,test,sofa,1,RM 10,10,test/IMG_6912_jpeg.rf.0d8494648277443e25debc0d3b99e497.jpg
+IMG_6918.jpg,test,sofa,1,RM 10,10,test/IMG_6918_jpeg.rf.af884bbf0f6febc574b7c4e341af5948.jpg
+IMG_6930.jpg,test,sofa,1,RM 50,50,valid/IMG_6930_jpeg.rf.6d221917f3cb04e4a30587ad13ca9180.jpg
+IMG_6960.jpg,test,sofa,1,RM 50,50,test/IMG_6960_jpeg.rf.ce7d73ea7029b96300fe6ad5c076742b.jpg
+IMG_7209.jpg,test,car_interior,1,RM 50,50,train/IMG_7209_jpeg.rf.cfd51027d4f008285e43677a89c805b5.jpg
+IMG_7246.jpg,test,car_interior,1,RM 50,50,valid/IMG_7246_jpeg.rf.8a07df3d51848432482ad82a969425c0.jpg
+IMG_7260.jpg,test,car_interior,1,RM 10,10,train/IMG_7260_jpeg.rf.f60bf53793cf4d152b3489e9268188ca.jpg
+IMG_7274.jpg,test,car_interior,1,RM 10,10,train/IMG_7274_jpeg.rf.7c9cfe446a66362d9c82a8cf932ea67a.jpg
+IMG_7287.jpg,test,car_interior,1,RM 50,50,valid/IMG_7287_jpeg.rf.372bb32b8840c94fd55d7a4f067062c1.jpg
+IMG_7296.jpg,test,car_interior,1,RM 20,20,train/IMG_7296_jpeg.rf.715cad641398a074c5c93bb1cedaeb64.jpg
+IMG_7320.jpg,test,car_interior,1,RM 5,5,train/IMG_7320_jpeg.rf.c8b0eb665795a0053c93cff81344f3a0.jpg
+IMG_7325.jpg,test,car_interior,1,RM 5,5,train/IMG_7325_jpeg.rf.ce70dc5adbaaa973c23eb9f2554a4f6d.jpg
+IMG_7345.jpg,test,car_interior,1,RM 5,5,train/IMG_7345_jpeg.rf.f2f57ce0a1e6fbff6381912553cb8df6.jpg
+IMG_7360.jpg,test,car_interior,1,RM 5,5,train/IMG_7360_jpeg.rf.708e1c33d6dcfae2b623b71efb1a4323.jpg
+IMG_7374.jpg,test,car_interior,1,RM 1,1,train/IMG_7374_jpeg.rf.1449d07bca8004d37e74ae0dd25d937b.jpg
+IMG_7383.jpg,test,car_interior,1,RM 1,1,valid/IMG_7383_jpeg.rf.2bbc54bb8c89c2ddeb1b6cc36ae54960.jpg
+IMG_7385.jpg,test,car_interior,1,RM 1,1,train/IMG_7385_jpeg.rf.409f802863c3bd579b1c07315626edb8.jpg
+IMG_7419.jpg,test,car_interior,1,RM 100,100,train/IMG_7419_jpeg.rf.c2edc3753b839496b6e3fb457fd574e8.jpg
+IMG_7430.jpg,test,car_interior,1,RM 100,100,train/IMG_7430_jpeg.rf.8036f7cca07960cf27331a7ea471db77.jpg
+IMG_7439.jpg,test,car_interior,1,RM 100,100,train/IMG_7439_jpeg.rf.e637256d18bd2270c7cd9282125ffc8b.jpg
+IMG_7456.jpg,test,parking_shed,1,RM 5,5,train/IMG_7456_jpeg.rf.b77aa36da15ea1014e157e4ccb60ae90.jpg
+IMG_7506.jpg,test,parking_shed,1,RM 1,1,train/IMG_7506_jpeg.rf.94352c1cd5a81a6c7f33378972a1618b.jpg
+IMG_7515.jpg,test,parking_shed,1,RM 1,1,train/IMG_7515_jpeg.rf.4ae0480003e80df662b4f3f062c3cb6e.jpg
+IMG_7524.jpg,test,parking_shed,1,RM 1,1,train/IMG_7524_jpeg.rf.3856ee70c081e868949dd50a78d82a8a.jpg
+IMG_7536.jpg,test,parking_shed,1,RM 20,20,train/IMG_7536_jpeg.rf.b586abac67faeb5aced99214a2000fcb.jpg
+IMG_7553.jpg,test,parking_shed,1,RM 20,20,train/IMG_7553_jpeg.rf.f4dcfe0b5969335e246ef3f5ac8e52e8.jpg
+IMG_7558.jpg,test,parking_shed,1,RM 10,10,train/IMG_7558_jpeg.rf.aaf7ab324b818a4666362d8a893ba4a6.jpg
+IMG_7577.jpg,test,parking_shed,1,RM 10,10,train/IMG_7577_jpeg.rf.e07c2cfafe965181ec3d7eab85a8b60d.jpg
+IMG_7653.jpg,test,dining_table,1,RM 20,20,train/IMG_7653_jpeg.rf.3257a109ceb5274de46f9421ea6ca99b.jpg
+IMG_7674.jpg,test,dining_table,1,RM 20,20,train/IMG_7674_jpeg.rf.52a25fdea241123f92d253ddadec61a4.jpg
+IMG_7681.jpg,test,dining_table,1,RM 20,20,train/IMG_7681_jpeg.rf.e77d79e7e5dd2811f825c2236be63571.jpg
+IMG_7704.jpg,test,dining_table,1,RM 10,10,train/IMG_7704_jpeg.rf.b2ed706ea19ca5a4ac112331765a5dd4.jpg
+IMG_7720.jpg,test,dining_table,1,RM 100,100,train/IMG_7720_jpeg.rf.6c0f613c1a5cf6c38d0ef4ad0402c28d.jpg
+IMG_7738.jpg,test,dining_table,1,RM 100,100,train/IMG_7738_jpeg.rf.f043e02ce6ce46afc48b33879927d0db.jpg
+IMG_7775.jpg,test,dining_table,1,RM 1,1,valid/IMG_7775_jpeg.rf.0eca194b7f77703cd6d395a363042e27.jpg
+IMG_7789.jpg,test,dining_table,1,RM 1,1,train/IMG_7789_jpeg.rf.5214b9176019caa656e8989127ccf37b.jpg
+IMG_7794.jpg,test,dining_table,1,RM 1,1,train/IMG_7794_jpeg.rf.5929475c6b3ebf5cf1a4ebce782a5505.jpg
+IMG_7815.jpg,test,dining_table,1,RM 5,5,train/IMG_7815_jpeg.rf.2a6633a1f686004abb7fe292117dc05a.jpg
+IMG_7824.jpg,test,dining_table,1,RM 5,5,train/IMG_7824_jpeg.rf.c905fe7aecbb91efe73dd83b1e13ddee.jpg
+IMG_7837.jpg,test,dining_table,1,RM 5,5,train/IMG_7837_jpeg.rf.7321312c2fd68bf9479ee16b08a82e8e.jpg
+IMG_7863.jpg,test,car_park,1,RM 50,50,train/IMG_7863_jpeg.rf.10d1cca3a2407dc9782cd5c4a74737cc.jpg
+IMG_7876.jpg,test,car_park,1,RM 20,20,train/IMG_7876_jpeg.rf.2edebeb0a0d89e7a2cd1ef54db5aa429.jpg
+IMG_7901.jpg,test,car_park,1,RM 10,10,train/IMG_7901_jpeg.rf.3a5a5e29b5b871a1ddee6b2e7a7b1c7c.jpg
+IMG_7903.jpg,test,car_park,1,RM 10,10,train/IMG_7903_jpeg.rf.c4033a2950726e6fab3e2dbe66a21389.jpg
+IMG_7919.jpg,test,car_park,1,RM 100,100,train/IMG_7919_jpeg.rf.b26f10b616e78eea3bdefd3b06c8610f.jpg
+IMG_7931.jpg,test,car_park,1,RM 100,100,train/IMG_7931_jpeg.rf.269a6c37dcd3c2424703ad7763870420.jpg
+IMG_7939.jpg,test,car_park,1,RM 100,100,valid/IMG_7939_jpeg.rf.b0335b35457121ff72cf7ab049092bba.jpg
+IMG_7956.jpg,test,car_park,1,RM 1,1,test/IMG_7956_jpeg.rf.ea4ebf871d4260676c572358177d23fd.jpg
+IMG_7966.jpg,test,car_park,1,RM 1,1,train/IMG_7966_jpeg.rf.9dc8fdd502689a8786d2c7468360978f.jpg
+IMG_8312.jpg,test,living_room,1,RM 20,20,train/IMG_8312_jpeg.rf.ba10283c64f82dc076575fc9486f2528.jpg
+IMG_8322.jpg,test,living_room,1,RM 20,20,train/IMG_8322_jpeg.rf.d84c0fa6d8065f6442f3a6ddd20adb5e.jpg
+IMG_8326.jpg,test,living_room,1,RM 5,5,train/IMG_8326_jpeg.rf.792ed7684357ece145e622fb858ddaa0.jpg
+IMG_8333.jpg,test,living_room,1,RM 100,100,train/IMG_8333_jpeg.rf.2e335f2d42928a91fa2e389378093abe.jpg
+IMG_8352.jpg,test,dressing_table,1,RM 10,10,train/IMG_8352_jpeg.rf.9466bdc511dc6affb256bd1abbda0849.jpg
+IMG_8367.jpg,test,dressing_table,1,RM 10,10,train/IMG_8367_jpeg.rf.bd4bffeb1bb17a3a8f7494cd6465f848.jpg
+IMG_8396.jpg,test,picnic_blanket,1,RM 50,50,valid/IMG_8396_jpeg.rf.d1568b234b6677ba9ec72120e421e0fd.jpg
+IMG_8417.jpg,test,picnic_blanket,1,RM 5,5,train/IMG_8417_jpeg.rf.2b7ee4e33600454e80f2caae5d5f43d6.jpg
+IMG_8434.jpg,test,picnic_blanket,1,RM 20,20,train/IMG_8434_jpeg.rf.9a05a5454d15e7c2d14f65670c33281e.jpg
+IMG_8460.jpg,test,picnic_blanket,1,RM 100,100,train/IMG_8460_jpeg.rf.4d772784c35ddb85ad3af39986f10e8e.jpg
+IMG_8465.jpg,test,picnic_blanket,1,RM 1,1,train/IMG_8465_jpeg.rf.184830160a358dd62805d664f62c2f84.jpg
+IMG_8474.jpg,test,picnic_blanket,1,RM 1,1,valid/IMG_8474_jpeg.rf.231760f1c7acfc4cdddd41a44c4ab4c3.jpg
+IMG_8479.jpg,test,picnic_blanket,1,RM 1,1,test/IMG_8479_jpeg.rf.56698ab6ab32b36167096e5dbd6e0bdc.jpg
+IMG_1622.jpg,tuning,event,1,RM 5,5,train/IMG_1622_jpeg.rf.c0a2951cfe542bd190f84cb9b10b55d1.jpg
+IMG_2853.jpg,tuning,bookshelf,1,RM 100,100,train/IMG_2853_jpeg.rf.e0c4db7ccc528e6f5a8c9e00585ded6a.jpg
+IMG_2868.jpg,tuning,bookshelf,1,RM 20,20,train/IMG_2868_jpeg.rf.235c4d5714496c3a63c3e7f146e41850.jpg
+IMG_2888.jpg,tuning,bookshelf,2,RM 50 + RM 100,150,train/IMG_2888_jpeg.rf.444191b13c5539ac6ab984643287a4f3.jpg
+IMG_2906.jpg,tuning,bookshelf,1,RM 50,50,train/IMG_2906_jpeg.rf.c43921be32d8858c53d3760ac4ae3416.jpg
+IMG_2928.jpg,tuning,bookshelf,1,RM 10,10,train/IMG_2928_jpeg.rf.4de35bee677d576dec0dd6dcd3e2bd1f.jpg
+IMG_2938.jpg,tuning,bookshelf,1,RM 10,10,train/IMG_2938_jpeg.rf.576477a1246065764523afcf086c2236.jpg
+IMG_2952.jpg,tuning,bookshelf,1,RM 5,5,train/IMG_2952_jpeg.rf.51aa040c4329e5b37a39ac417526aca7.jpg
+IMG_2962.jpg,tuning,bookshelf,1,RM 1,1,train/IMG_2962_jpeg.rf.f9b15d054fddd32b7b9819442cd5f1d2.jpg
+IMG_2972.jpg,tuning,bookshelf,1,RM 1,1,train/IMG_2972_jpeg.rf.28005728dd21470c3bfa95dca58ff3e1.jpg
+IMG_4704.jpg,tuning,tiled_floor,1,RM 20,20,train/IMG_4704_jpeg.rf.7467dfc516d2eeb98adf9d6205086b48.jpg
+IMG_4709.jpg,tuning,tiled_floor,1,RM 10,10,train/IMG_4709_jpeg.rf.72d101a66f0bd2a00042fab46639adf0.jpg
+IMG_4715.jpg,tuning,tiled_floor,1,RM 1,1,train/IMG_4715_jpeg.rf.7fd80d2f33859ed47e2fa97a6818797e.jpg
+IMG_4742.jpg,tuning,tiled_floor,2,RM 50 + RM 100,150,train/IMG_4742_jpeg.rf.79d817b8a8fb0211cf2b5011d002e979.jpg
+IMG_5172.jpg,tuning,fast_food,1,RM 100,100,train/IMG_5172_JPG.rf.d4d46d67215d6017437efd661b61d21b.jpg
+IMG_5194.jpg,tuning,fast_food,1,RM 10,10,train/IMG_5194_jpeg.rf.1a5c5966a513650615490a4a9929ba5f.jpg
+IMG_5202.jpg,tuning,fast_food,1,RM 5,5,train/IMG_5202_jpeg.rf.a36c10c97bfc22bcadb37aefc443ca6e.jpg
+IMG_5207.jpg,tuning,fast_food,1,RM 50,50,train/IMG_5207_JPG.rf.8454758ac361fbd972d68fb64140cc20.jpg
+IMG_5519.jpg,tuning,garden,1,RM 50,50,train/IMG_5519_jpeg.rf.e3d92423bb9b043ce652d2f4edb99c71.jpg
+IMG_5579.jpg,tuning,garden,1,RM 5,5,train/IMG_5579_jpeg.rf.ba22d8a7dda0d1caa201d230cd7ad426.jpg
+IMG_5602.jpg,tuning,garden,1,RM 1,1,train/IMG_5602_jpeg.rf.35c689fd02a37f96fd9da6b19b8ad606.jpg
+IMG_5614.jpg,tuning,garden,1,RM 1,1,train/IMG_5614_jpeg.rf.10c8e3a9e3a68b93999d96d1edc4fb41.jpg
+IMG_5622.jpg,tuning,garden,1,RM 1,1,train/IMG_5622_jpeg.rf.d2f8c44d0ccb5a90887569c9b2096149.jpg
+IMG_5634.jpg,tuning,garden,1,RM 1,1,train/IMG_5634_jpeg.rf.fb92381a7d9497e510f4e3641866656b.jpg
+IMG_5660.jpg,tuning,garden,1,RM 20,20,train/IMG_5660_jpeg.rf.d475e7801fc6b9ad0bc5238632a1e56d.jpg
+IMG_5675.jpg,tuning,garden,1,RM 20,20,train/IMG_5675_jpeg.rf.0b5a9ea6aaaf38df5551c6f5e0fc1cfe.jpg
+IMG_5681.jpg,tuning,garden,1,RM 20,20,train/IMG_5681_jpeg.rf.d83f5c42ece0a25e6aab64582b2751ba.jpg
+IMG_5714.jpg,tuning,garden,1,RM 10,10,train/IMG_5714_jpeg.rf.ffd1fea5ca82abd127a3224e1de030bc.jpg
+IMG_5728.jpg,tuning,garden,1,RM 10,10,train/IMG_5728_jpeg.rf.8f93b025925baae2e0a484821bbcdff5.jpg
+IMG_5732.jpg,tuning,garden,1,RM 10,10,train/IMG_5732_jpeg.rf.80635f27b6824829e326d79bd604f990.jpg
+IMG_5750.jpg,tuning,garden,1,RM 100,100,train/IMG_5750_jpeg.rf.d97d309c2822849663595b78ed02d484.jpg
+IMG_5757.jpg,tuning,garden,1,RM 100,100,train/IMG_5757_jpeg.rf.cb45a4c50fe40412666b894e72e2fa63.jpg
+IMG_5774.jpg,tuning,garden,1,RM 100,100,train/IMG_5774_jpeg.rf.9dcc97be4d1b843166345e3bd1e68b33.jpg
+IMG_5789.jpg,tuning,garden,1,RM 100,100,train/IMG_5789_jpeg.rf.ad2455bd6a745abbacbf7da03a242c32.jpg
+IMG_5793.jpg,tuning,garden,1,RM 100,100,train/IMG_5793_jpeg.rf.d3e44b0e5c59992249771e070bf0c327.jpg
+IMG_5796.jpg,tuning,garden,2,RM 1 + RM 100,101,train/IMG_5796_jpeg.rf.123766fa777304d602239c6c245d2e4c.jpg
+IMG_5797.jpg,tuning,garden,2,RM 5 + RM 50,55,train/IMG_5797_jpeg.rf.297e99f11aada14c6115a8e2650cc02b.jpg
+IMG_5799.jpg,tuning,garden,2,RM 5 + RM 50,55,train/IMG_5799_jpeg.rf.55ab3904955db9ee81c6b6383cf65e1f.jpg
+IMG_5801.jpg,tuning,garden,2,RM 5 + RM 50,55,train/IMG_5801_jpeg.rf.6fe6e6344d5ccba474e15c33281d2317.jpg
+IMG_5802.jpg,tuning,garden,2,RM 5 + RM 50,55,train/IMG_5802_jpeg.rf.f9ce8893b10f7acde6b7ad63a2953e48.jpg
+IMG_5804.jpg,tuning,garden,2,RM 5 + RM 50,55,train/IMG_5804_jpeg.rf.cdf6063bbadd05cf556069257431e245.jpg
+IMG_5805.jpg,tuning,garden,2,RM 10 + RM 20,30,train/IMG_5805_jpeg.rf.c2857e687451cc2e1292578465b14c51.jpg
+IMG_5807.jpg,tuning,garden,2,RM 10 + RM 20,30,train/IMG_5807_jpeg.rf.1ba2e201f06449def145085e6cb126c7.jpg
+IMG_5808.jpg,tuning,garden,2,RM 10 + RM 20,30,train/IMG_5808_jpeg.rf.44154c98d27edde47fb30e98951d0a04.jpg
+IMG_5810.jpg,tuning,garden,2,RM 10 + RM 20,30,train/IMG_5810_jpeg.rf.515e7d613ac82229a294a9bd68f6036d.jpg
+IMG_5814.jpg,tuning,garden,1,RM 20,20,train/IMG_5814_jpeg.rf.0bf15b9219054024730b2b89bb2cf242.jpg
+IMG_5819.jpg,tuning,garden,1,RM 10,10,train/IMG_5819_jpeg.rf.d2637fa416d986c913aa359e55caf8db.jpg
+IMG_5821.jpg,tuning,garden,1,RM 5,5,train/IMG_5821_jpeg.rf.7189694611fe46b2f06a5cb4323e6510.jpg
+IMG_5825.jpg,tuning,garden,1,RM 50,50,train/IMG_5825_jpeg.rf.d54274f4644b7e31a0d4bc2e31a29db2.jpg
+IMG_5833.jpg,tuning,garden,1,RM 1,1,train/IMG_5833_jpeg.rf.c29ceeed82c2596c5b627c5d4d16c73d.jpg
+IMG_5839.jpg,tuning,garden,1,RM 1,1,train/IMG_5839_jpeg.rf.4e8fcb70b3ac34c4666d69242df5c6c4.jpg
+IMG_7113.jpg,tuning,dark_room,1,RM 10,10,train/IMG_7113_jpeg.rf.bcdf1d71b97a9ff1662efc117a65f42c.jpg
+IMG_7130.jpg,tuning,dark_room,1,RM 20,20,train/IMG_7130_jpeg.rf.b2ebbaa4367a19e729940f65e2610ac7.jpg
+IMG_7146.jpg,tuning,dark_room,1,RM 5,5,test/IMG_7146_jpeg.rf.4f146ed890989b7127437254728d672a.jpg
+IMG_7161.jpg,tuning,dark_room,1,RM 1,1,train/IMG_7161_jpeg.rf.ad64fbd04b75c0d2f3098fdde9fc11c0.jpg
+IMG_7167.jpg,tuning,dark_room,1,RM 1,1,train/IMG_7167_jpeg.rf.8edd81f1ca7f6a95938769ce3d7c8dea.jpg
+IMG_7178.jpg,tuning,dark_room,1,RM 100,100,train/IMG_7178_jpeg.rf.cda0611c46dba089088a3235c95b4ad4.jpg
+IMG_7190.jpg,tuning,dark_room,1,RM 100,100,valid/IMG_7190_jpeg.rf.0e8479d35bf2a771a4857f7c2a2e36d5.jpg
+IMG_7193.jpg,tuning,dark_room,1,RM 100,100,train/IMG_7193_jpeg.rf.aa21e131f7a91524e4d4837b756bd625.jpg
+IMG_7602.jpg,tuning,shop_baskets,1,RM 100,100,train/IMG_7602_jpeg.rf.690d24c34fc9a6de83d977a5893af093.jpg
+IMG_7613-2.jpg,tuning,shop_baskets,1,RM 100,100,train/IMG_7613-2_JPG.rf.3dcc4be67723bf8a9c98628f77c9c5ae.jpg
+IMG_7621.jpg,tuning,shop_baskets,1,RM 50,50,train/IMG_7621_jpeg.rf.354d4d7bf015e499818f5c3790f65be9.jpg
+IMG_7635.jpg,tuning,shop_baskets,1,RM 50,50,train/IMG_7635_jpeg.rf.50695de28d8931c84c72837eba652eb3.jpg
+IMG_3944.jpg,validation,waiting_hall,1,RM 5,5,train/IMG_3944_jpeg.rf.3727990390220605a3bac9c588a0560d.jpg
+IMG_3954.jpg,validation,waiting_hall,1,RM 100,100,train/IMG_3954_jpeg.rf.7ea51be7cbc8f9efb6b0d8b012c56eca.jpg
+IMG_3961.jpg,validation,waiting_hall,1,RM 50,50,train/IMG_3961_jpeg.rf.d85b91c9b2efaabe70d0babb66be4a8a.jpg
+IMG_3985.jpg,validation,waiting_hall,1,RM 20,20,train/IMG_3985_jpeg.rf.0751754c4dd5dfa9f89efcc3bd4b9c46.jpg
+IMG_4005.jpg,validation,waiting_hall,1,RM 10,10,train/IMG_4005_jpeg.rf.c9b7608b346443b9023ad881fc360ef5.jpg
+IMG_4023.jpg,validation,waiting_hall,1,RM 10,10,test/IMG_4023_jpeg.rf.cc797c15c093a59a1e8579d4f8a70927.jpg
+IMG_4028.jpg,validation,waiting_hall,1,RM 1,1,train/IMG_4028_jpeg.rf.76860f7f9b9c8c9f52ed8a58e5d0081e.jpg
+IMG_4039.jpg,validation,waiting_hall,2,RM 1 + RM 5,6,train/IMG_4039_jpeg.rf.f6101b95555e44916348af2b3026313d.jpg
+IMG_4040.jpg,validation,waiting_hall,2,RM 5 + RM 50,55,train/IMG_4040_jpeg.rf.201af38f35e16fd64b055f6811cb8ee9.jpg
+IMG_4042.jpg,validation,waiting_hall,2,RM 5 + RM 50,55,train/IMG_4042_jpeg.rf.24ccf8c1cb6c658d297e071ed303ba1a.jpg
+IMG_4044.jpg,validation,waiting_hall,2,RM 10 + RM 20,30,train/IMG_4044_jpeg.rf.5668643a1fc7ae3f0aacb4d5372e0e57.jpg
+IMG_4045.jpg,validation,waiting_hall,2,RM 10 + RM 20,30,train/IMG_4045_jpeg.rf.f9865cc412788b21961c97c87c2e3dce.jpg
+IMG_4047.jpg,validation,waiting_hall,2,RM 10 + RM 20,30,train/IMG_4047_jpeg.rf.1c767e159f6671edef67286c5ce83836.jpg
+IMG_4057.jpg,validation,waiting_hall,1,RM 10,10,train/IMG_4057_jpeg.rf.fc438f4b882aeb988e51889cca107064.jpg
+IMG_4070.jpg,validation,waiting_hall,1,RM 20,20,train/IMG_4070_jpeg.rf.4dd4573ff218f48dcc366e53c75dcbcf.jpg
+IMG_4074.jpg,validation,waiting_hall,1,RM 100,100,train/IMG_4074_jpeg.rf.9c4f67cd92260dcfd6eb73744c9f445e.jpg
+IMG_4097.jpg,validation,waiting_hall,1,RM 50,50,train/IMG_4097_jpeg.rf.136a33586a19645fafde2aff961a6349.jpg
+IMG_5300.jpg,validation,mall,1,RM 1,1,train/IMG_5300_jpeg.rf.1e06f942f28dc66f03d5e831362d65fc.jpg
+IMG_6247.jpg,validation,balcony,1,RM 100,100,train/IMG_6247_jpeg.rf.dbabfe616501753587560271b0d044ae.jpg
+IMG_6257.jpg,validation,balcony,1,RM 20,20,train/IMG_6257_jpeg.rf.2289f3daf4edcf4cd874ee2ed17b6725.jpg
+IMG_6277.jpg,validation,balcony,1,RM 10,10,train/IMG_6277_jpeg.rf.9741dcd9457a00f1fc788b8e87377384.jpg
+IMG_6287.jpg,validation,balcony,1,RM 5,5,train/IMG_6287_jpeg.rf.5ddb8b487399792f412f34172c445026.jpg
+IMG_6299.jpg,validation,balcony,1,RM 1,1,train/IMG_6299_jpeg.rf.b483f6cfe3d624305d183b3df4b1107e.jpg
+IMG_6310.jpg,validation,balcony,1,RM 1,1,test/IMG_6310_jpeg.rf.680457db68c093a201ca572e46bf7904.jpg
+IMG_6323.jpg,validation,balcony,1,RM 50,50,test/IMG_6323_jpeg.rf.5d5941ae9ad26b1b4459c99ed584dea3.jpg
+IMG_6369.jpg,validation,balcony,1,RM 100,100,test/IMG_6369_jpeg.rf.394b359d075a926fdfc14607a4700cc9.jpg
+IMG_6387.jpg,validation,balcony,1,RM 1,1,train/IMG_6387_jpeg.rf.cbdadcd2e9e9ca5d252945c55b0561ff.jpg
+IMG_6403.jpg,validation,balcony,1,RM 10,10,test/IMG_6403_jpeg.rf.fe9142384b6dcca0ddcedfbdfe53ed2d.jpg
+IMG_6412.jpg,validation,balcony,1,RM 5,5,test/IMG_6412_jpeg.rf.1dbb6403f0b6cf63dc51c15b5743f191.jpg
+IMG_6415.jpg,validation,balcony,1,RM 5,5,test/IMG_6415_jpeg.rf.d49129bdb1e53e804f35dd5f9843c9f9.jpg

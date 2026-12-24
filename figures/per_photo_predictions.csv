@@ -1,0 +1,415 @@
+method,file,scene,true_notes,found_notes,true_RM,found_RM,time_s
+baseline,IMG_2506.jpg,restaurant_flowers,RM 20,RM 20,20,20,0.182
+baseline,IMG_2513.jpg,restaurant_flowers,RM 20,RM 20,20,20,0.197
+baseline,IMG_2523.jpg,restaurant_flowers,RM 10,RM 10,10,10,0.2
+baseline,IMG_2539.jpg,restaurant_flowers,RM 10,RM 10,10,10,0.193
+baseline,IMG_2552.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.225
+baseline,IMG_2565.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.22
+baseline,IMG_2582.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.214
+baseline,IMG_2590.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.216
+baseline,IMG_2608.jpg,restaurant_flowers,RM 50,RM 50,50,50,0.204
+baseline,IMG_2616.jpg,restaurant_flowers,RM 50,RM 50,50,50,0.195
+baseline,IMG_2635.jpg,restaurant_flowers,RM 20,RM 20,20,20,0.203
+baseline,IMG_2659.jpg,restaurant_flowers,RM 1,RM 1,1,1,0.203
+baseline,IMG_2673.jpg,restaurant_flowers,RM 5,RM 5,5,5,0.206
+baseline,IMG_3050.jpg,dark_table_carpet,RM 50,RM 50,50,50,0.197
+baseline,IMG_3060.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.197
+baseline,IMG_3069.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.216
+baseline,IMG_3077.jpg,dark_table_carpet,RM 1,RM 1,1,1,0.125
+baseline,IMG_3091.jpg,dark_table_carpet,RM 10,RM 10,10,10,0.217
+baseline,IMG_3111.jpg,dark_table_carpet,RM 20,RM 20,20,20,0.214
+baseline,IMG_3123.jpg,dark_table_carpet,RM 100,RM 5,100,5,0.2
+baseline,IMG_3126.jpg,dark_table_carpet,RM 50 + RM 5,RM 100,55,100,0.248
+baseline,IMG_3129.jpg,dark_table_carpet,RM 5 + RM 50,RM 50,55,50,0.232
+baseline,IMG_3130.jpg,dark_table_carpet,RM 5 + RM 50,RM 50,55,50,0.234
+baseline,IMG_3169.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.188
+baseline,IMG_3170.jpg,dark_table_carpet,RM 10 + RM 20,RM 20,30,20,0.246
+baseline,IMG_3175.jpg,dark_table_carpet,RM 20 + RM 10,RM 10,30,10,0.19
+baseline,IMG_3177.jpg,dark_table_carpet,RM 20 + RM 10,RM 10,30,10,0.202
+baseline,IMG_3188.jpg,dark_table_carpet,RM 100,RM 100,100,100,0.211
+baseline,IMG_3190.jpg,dark_table_carpet,RM 100,RM 100,100,100,0.192
+baseline,IMG_3394.jpg,flower_painting,RM 1,RM 1,1,1,0.191
+baseline,IMG_3415.jpg,flower_painting,RM 50,RM 20,50,20,0.203
+baseline,IMG_3420.jpg,flower_painting,RM 1,RM 5,1,5,0.207
+baseline,IMG_3425.jpg,flower_painting,RM 1,RM 1,1,1,0.192
+baseline,IMG_3426.jpg,flower_painting,RM 1 + RM 50,RM 1,51,1,0.237
+baseline,IMG_3428.jpg,flower_painting,RM 1 + RM 50,RM 1,51,1,0.22
+baseline,IMG_3429.jpg,flower_painting,RM 50 + RM 1,RM 1,51,1,0.231
+baseline,IMG_3430.jpg,flower_painting,RM 100,RM 100,100,100,0.207
+baseline,IMG_3438.jpg,flower_painting,RM 50 + RM 100,RM 5,150,5,0.23
+baseline,IMG_3440.jpg,flower_painting,RM 50 + RM 100,RM 100,150,100,0.197
+baseline,IMG_3441.jpg,flower_painting,RM 100 + RM 50,RM 100,150,100,0.204
+baseline,IMG_3447.jpg,flower_painting,RM 20,RM 20,20,20,0.206
+baseline,IMG_3453.jpg,flower_painting,RM 10,RM 10,10,10,0.203
+baseline,IMG_3456.jpg,flower_painting,RM 20 + RM 10,RM 20,30,20,0.232
+baseline,IMG_3458.jpg,flower_painting,RM 20 + RM 10,RM 10,30,10,0.197
+baseline,IMG_3459.jpg,flower_painting,RM 20 + RM 10,RM 10,30,10,0.205
+baseline,IMG_3468.jpg,flower_painting,RM 50 + RM 5,RM 50,55,50,0.238
+baseline,IMG_3469.jpg,flower_painting,RM 5 + RM 50,RM 5,55,5,0.193
+baseline,IMG_3471.jpg,flower_painting,RM 50 + RM 5,RM 5,55,5,0.198
+baseline,IMG_3473.jpg,flower_painting,RM 5 + RM 50,RM 50,55,50,0.229
+baseline,IMG_3475.jpg,flower_painting,RM 50 + RM 5,RM 50,55,50,0.225
+baseline,IMG_3478.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.213
+baseline,IMG_3481.jpg,dark_table_carpet,RM 20 + RM 10,RM 20,30,20,0.228
+baseline,IMG_3482.jpg,dark_table_carpet,RM 10 + RM 20,RM 10,30,10,0.234
+baseline,IMG_3555.jpg,supermarket,RM 100,RM 5,100,5,0.218
+baseline,IMG_3576.jpg,supermarket,RM 100,RM 100,100,100,0.213
+baseline,IMG_3583.jpg,supermarket,RM 50,RM 50,50,50,0.222
+baseline,IMG_3607.jpg,supermarket,RM 5,RM 5,5,5,0.22
+baseline,IMG_3639.jpg,supermarket,RM 1,RM 1,1,1,0.211
+baseline,IMG_3652.jpg,supermarket,RM 10,RM 10,10,10,0.213
+baseline,IMG_3660.jpg,supermarket,RM 20,RM 20,20,20,0.208
+baseline,IMG_3696.jpg,fur_rug,RM 100,RM 100,100,100,0.214
+baseline,IMG_3708.jpg,fur_rug,RM 100,,100,0,0.195
+baseline,IMG_3735.jpg,fur_rug,RM 1,RM 1,1,1,0.213
+baseline,IMG_3745.jpg,fur_rug,RM 50,RM 50,50,50,0.201
+baseline,IMG_3749.jpg,fur_rug,RM 1,RM 100,1,100,0.198
+baseline,IMG_3755.jpg,fur_rug,RM 1 + RM 50,RM 1,51,1,0.247
+baseline,IMG_3757.jpg,fur_rug,RM 50 + RM 1,RM 50,51,50,0.205
+baseline,IMG_3758.jpg,fur_rug,RM 50 + RM 1,RM 20,51,20,0.22
+baseline,IMG_3760.jpg,fur_rug,RM 50 + RM 100,RM 50,150,50,0.24
+baseline,IMG_3761.jpg,fur_rug,RM 100 + RM 50,RM 100,150,100,0.198
+baseline,IMG_3763.jpg,fur_rug,RM 100 + RM 50,RM 100,150,100,0.232
+baseline,IMG_3777.jpg,fur_rug,RM 20,RM 20,20,20,0.21
+baseline,IMG_3790.jpg,fur_rug,RM 10,,10,0,0.191
+baseline,IMG_3804.jpg,fur_rug,RM 20 + RM 10,RM 20,30,20,0.25
+baseline,IMG_3805.jpg,fur_rug,RM 10 + RM 20,RM 20,30,20,0.254
+baseline,IMG_3807.jpg,fur_rug,RM 10 + RM 20,RM 20,30,20,0.238
+baseline,IMG_3814.jpg,fur_rug,RM 5,RM 5,5,5,0.192
+baseline,IMG_3825.jpg,fur_rug,RM 5,RM 5,5,5,0.191
+baseline,IMG_3826.jpg,fur_rug,RM 5 + RM 50,RM 1,55,1,0.243
+baseline,IMG_3827.jpg,fur_rug,RM 50 + RM 5,RM 20,55,20,0.241
+baseline,IMG_3829.jpg,fur_rug,RM 50 + RM 5,RM 50,55,50,0.23
+baseline,IMG_3830.jpg,fur_rug,RM 5 + RM 50,RM 5,55,5,0.214
+baseline,IMG_3833.jpg,fur_rug,RM 50 + RM 5,RM 100,55,100,0.212
+baseline,IMG_4751.jpg,cafe,RM 20 + RM 5,RM 20,25,20,0.206
+baseline,IMG_4754.jpg,cafe,RM 20 + RM 5 + RM 10,RM 20,35,20,0.2
+baseline,IMG_4759.jpg,cafe,RM 10 + RM 5,RM 10,15,10,0.187
+baseline,IMG_4762.jpg,cafe,RM 1,,1,0,0.195
+baseline,IMG_4765.jpg,cafe,RM 5,RM 5,5,5,0.196
+baseline,IMG_4962.jpg,bedroom,RM 100,RM 100,100,100,0.209
+baseline,IMG_4989.jpg,bedroom,RM 50,RM 1,50,1,0.223
+baseline,IMG_5002.jpg,bedroom,RM 10,RM 10,10,10,0.103
+baseline,IMG_5014.jpg,bedroom,RM 20,RM 20,20,20,0.139
+baseline,IMG_5025.jpg,bedroom,RM 1,RM 1,1,1,0.128
+baseline,IMG_5039.jpg,bedroom,RM 5,RM 5,5,5,0.166
+baseline,IMG_5041.jpg,bedroom,RM 20 + RM 10,RM 20,30,20,0.214
+baseline,IMG_5042.jpg,bedroom,RM 10 + RM 20,RM 20,30,20,0.217
+baseline,IMG_5060.jpg,bedroom,RM 100,RM 100,100,100,0.194
+baseline,IMG_5071.jpg,bedroom,RM 100,RM 100,100,100,0.18
+baseline,IMG_5107.jpg,bedroom,RM 1,RM 1,1,1,0.196
+baseline,IMG_5333.jpg,roadside,RM 1,,1,0,0.201
+baseline,IMG_5342.jpg,roadside,RM 20,,20,0,0.186
+baseline,IMG_5353.jpg,roadside,RM 50,RM 50,50,50,0.214
+baseline,IMG_5362.jpg,riverside_lawn,RM 100,RM 100,100,100,0.206
+baseline,IMG_5367.jpg,riverside_lawn,RM 100,RM 1,100,1,0.211
+baseline,IMG_5391.jpg,riverside_lawn,RM 20,RM 20,20,20,0.207
+baseline,IMG_5409.jpg,riverside_lawn,RM 100 + RM 20,RM 20,120,20,0.201
+baseline,IMG_5412.jpg,riverside_lawn,RM 20,RM 20,20,20,0.189
+baseline,IMG_5428.jpg,riverside_lawn,RM 10,RM 10,10,10,0.197
+baseline,IMG_5437.jpg,riverside_lawn,RM 1,RM 1,1,1,0.2
+baseline,IMG_5445.jpg,riverside_lawn,RM 1,,1,0,0.199
+baseline,IMG_5446.jpg,riverside_lawn,RM 5,RM 5,5,5,0.197
+baseline,IMG_5910.jpg,food_court,RM 20,RM 20,20,20,0.2
+baseline,IMG_5951.jpg,food_court,RM 1,RM 1,1,1,0.19
+baseline,IMG_5959.jpg,food_court,RM 100,RM 100,100,100,0.176
+baseline,IMG_5978.jpg,food_court,RM 5,RM 5,5,5,0.191
+baseline,IMG_5985.jpg,food_court,RM 5,RM 5,5,5,0.203
+baseline,IMG_5990.jpg,food_court,RM 10,RM 5,10,5,0.218
+baseline,IMG_6009.jpg,food_court,RM 20,,20,0,0.19
+baseline,IMG_6015.jpg,food_court,RM 100,RM 100,100,100,0.196
+baseline,IMG_6055.jpg,blue_chairs,RM 10,RM 10,10,10,0.192
+baseline,IMG_6068.jpg,blue_chairs,RM 10,RM 10,10,10,0.175
+baseline,IMG_6076.jpg,blue_chairs,RM 100,RM 100,100,100,0.211
+baseline,IMG_6092.jpg,blue_chairs,RM 20,RM 20,20,20,0.204
+baseline,IMG_6103.jpg,blue_chairs,RM 5,RM 5,5,5,0.199
+baseline,IMG_6116.jpg,blue_chairs,RM 1,RM 1,1,1,0.203
+baseline,IMG_6121.jpg,blue_chairs,RM 1,RM 1,1,1,0.213
+baseline,IMG_6128.jpg,patterned_floor,RM 1,RM 1,1,1,0.203
+baseline,IMG_6180.jpg,patterned_floor,RM 100,RM 5,100,5,0.211
+baseline,IMG_6206.jpg,patterned_floor,RM 50,RM 50,50,50,0.199
+baseline,IMG_6348.jpg,patterned_floor,RM 50,RM 50,50,50,0.196
+baseline,IMG_6662.jpg,car_interior,RM 100,RM 100,100,100,0.207
+baseline,IMG_6682.jpg,car_interior,RM 100,RM 5,100,5,0.204
+baseline,IMG_6694.jpg,car_interior,RM 20,RM 20,20,20,0.206
+baseline,IMG_6699.jpg,car_interior,RM 20,RM 20,20,20,0.206
+baseline,IMG_6716.jpg,car_interior,RM 10,RM 10,10,10,0.205
+baseline,IMG_6734.jpg,car_interior,RM 10,RM 10,10,10,0.2
+baseline,IMG_6760.jpg,car_interior,RM 5,RM 1,5,1,0.225
+baseline,IMG_6774.jpg,car_interior,RM 1,RM 1,1,1,0.166
+baseline,IMG_6780.jpg,car_interior,RM 1,RM 1,1,1,0.2
+baseline,IMG_6803.jpg,sofa,RM 100,RM 5,100,5,0.203
+baseline,IMG_6819.jpg,sofa,RM 100,RM 100,100,100,0.217
+baseline,IMG_6834.jpg,sofa,RM 1,RM 1,1,1,0.188
+baseline,IMG_6847.jpg,sofa,RM 1,RM 1,1,1,0.154
+baseline,IMG_6863.jpg,sofa,RM 5,RM 5,5,5,0.16
+baseline,IMG_6900.jpg,sofa,RM 20,RM 20,20,20,0.168
+baseline,IMG_6912.jpg,sofa,RM 10,RM 10,10,10,0.179
+baseline,IMG_6918.jpg,sofa,RM 10,RM 10,10,10,0.194
+baseline,IMG_6930.jpg,sofa,RM 50,RM 5,50,5,0.207
+baseline,IMG_6960.jpg,sofa,RM 50,RM 100,50,100,0.185
+baseline,IMG_7209.jpg,car_interior,RM 50,RM 50,50,50,0.184
+baseline,IMG_7246.jpg,car_interior,RM 50,RM 10,50,10,0.206
+baseline,IMG_7260.jpg,car_interior,RM 10,RM 10,10,10,0.198
+baseline,IMG_7274.jpg,car_interior,RM 10,RM 10,10,10,0.189
+baseline,IMG_7287.jpg,car_interior,RM 50,RM 50,50,50,0.21
+baseline,IMG_7296.jpg,car_interior,RM 20,RM 20,20,20,0.218
+baseline,IMG_7320.jpg,car_interior,RM 5,RM 5,5,5,0.197
+baseline,IMG_7325.jpg,car_interior,RM 5,RM 5,5,5,0.153
+baseline,IMG_7345.jpg,car_interior,RM 5,RM 5,5,5,0.182
+baseline,IMG_7360.jpg,car_interior,RM 5,RM 5,5,5,0.205
+baseline,IMG_7374.jpg,car_interior,RM 1,RM 1,1,1,0.21
+baseline,IMG_7383.jpg,car_interior,RM 1,RM 1,1,1,0.196
+baseline,IMG_7385.jpg,car_interior,RM 1,RM 1,1,1,0.17
+baseline,IMG_7419.jpg,car_interior,RM 100,RM 100,100,100,0.215
+baseline,IMG_7430.jpg,car_interior,RM 100,RM 100,100,100,0.195
+baseline,IMG_7439.jpg,car_interior,RM 100,RM 100,100,100,0.217
+baseline,IMG_7456.jpg,parking_shed,RM 5,,5,0,0.194
+baseline,IMG_7506.jpg,parking_shed,RM 1,RM 1,1,1,0.21
+baseline,IMG_7515.jpg,parking_shed,RM 1,RM 20,1,20,0.22
+baseline,IMG_7524.jpg,parking_shed,RM 1,RM 1,1,1,0.192
+baseline,IMG_7536.jpg,parking_shed,RM 20,,20,0,0.163
+baseline,IMG_7553.jpg,parking_shed,RM 20,RM 20,20,20,0.225
+baseline,IMG_7558.jpg,parking_shed,RM 10,RM 10,10,10,0.212
+baseline,IMG_7577.jpg,parking_shed,RM 10,RM 5,10,5,0.203
+baseline,IMG_7653.jpg,dining_table,RM 20,RM 20,20,20,0.193
+baseline,IMG_7674.jpg,dining_table,RM 20,RM 20,20,20,0.2
+baseline,IMG_7681.jpg,dining_table,RM 20,RM 20,20,20,0.188
+baseline,IMG_7704.jpg,dining_table,RM 10,RM 10,10,10,0.2
+baseline,IMG_7720.jpg,dining_table,RM 100,RM 5,100,5,0.218
+baseline,IMG_7738.jpg,dining_table,RM 100,RM 100,100,100,0.191
+baseline,IMG_7775.jpg,dining_table,RM 1,RM 1,1,1,0.212
+baseline,IMG_7789.jpg,dining_table,RM 1,RM 100,1,100,0.222
+baseline,IMG_7794.jpg,dining_table,RM 1,,1,0,0.192
+baseline,IMG_7815.jpg,dining_table,RM 5,RM 5,5,5,0.219
+baseline,IMG_7824.jpg,dining_table,RM 5,RM 5,5,5,0.205
+baseline,IMG_7837.jpg,dining_table,RM 5,RM 5,5,5,0.21
+baseline,IMG_7863.jpg,car_park,RM 50,RM 50,50,50,0.199
+baseline,IMG_7876.jpg,car_park,RM 20,RM 20,20,20,0.21
+baseline,IMG_7901.jpg,car_park,RM 10,RM 5,10,5,0.208
+baseline,IMG_7903.jpg,car_park,RM 10,RM 5,10,5,0.194
+baseline,IMG_7919.jpg,car_park,RM 100,RM 5,100,5,0.216
+baseline,IMG_7931.jpg,car_park,RM 100,RM 5,100,5,0.206
+baseline,IMG_7939.jpg,car_park,RM 100,RM 100,100,100,0.214
+baseline,IMG_7956.jpg,car_park,RM 1,RM 1,1,1,0.185
+baseline,IMG_7966.jpg,car_park,RM 1,RM 1,1,1,0.201
+baseline,IMG_8312.jpg,living_room,RM 20,RM 20,20,20,0.194
+baseline,IMG_8322.jpg,living_room,RM 20,RM 20,20,20,0.189
+baseline,IMG_8326.jpg,living_room,RM 5,RM 5,5,5,0.204
+baseline,IMG_8333.jpg,living_room,RM 100,RM 100,100,100,0.197
+baseline,IMG_8352.jpg,dressing_table,RM 10,RM 5,10,5,0.218
+baseline,IMG_8367.jpg,dressing_table,RM 10,,10,0,0.174
+baseline,IMG_8396.jpg,picnic_blanket,RM 50,RM 50,50,50,0.232
+baseline,IMG_8417.jpg,picnic_blanket,RM 5,RM 5,5,5,0.208
+baseline,IMG_8434.jpg,picnic_blanket,RM 20,RM 20,20,20,0.21
+baseline,IMG_8460.jpg,picnic_blanket,RM 100,RM 100,100,100,0.199
+baseline,IMG_8465.jpg,picnic_blanket,RM 1,RM 100,1,100,0.221
+baseline,IMG_8474.jpg,picnic_blanket,RM 1,RM 5,1,5,0.202
+baseline,IMG_8479.jpg,picnic_blanket,RM 1,,1,0,0.182
+proposed,IMG_2506.jpg,restaurant_flowers,RM 20,RM 20,20,20,0.416
+proposed,IMG_2513.jpg,restaurant_flowers,RM 20,RM 20,20,20,0.318
+proposed,IMG_2523.jpg,restaurant_flowers,RM 10,RM 10,10,10,0.511
+proposed,IMG_2539.jpg,restaurant_flowers,RM 10,RM 10,10,10,0.378
+proposed,IMG_2552.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.537
+proposed,IMG_2565.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.52
+proposed,IMG_2582.jpg,restaurant_flowers,RM 100,RM 100,100,100,0.516
+proposed,IMG_2590.jpg,restaurant_flowers,RM 100,RM 100 + RM 10,100,110,0.862
+proposed,IMG_2608.jpg,restaurant_flowers,RM 50,RM 50,50,50,0.562
+proposed,IMG_2616.jpg,restaurant_flowers,RM 50,RM 50,50,50,0.603
+proposed,IMG_2635.jpg,restaurant_flowers,RM 20,RM 20,20,20,0.354
+proposed,IMG_2659.jpg,restaurant_flowers,RM 1,RM 1,1,1,0.333
+proposed,IMG_2673.jpg,restaurant_flowers,RM 5,RM 5,5,5,0.378
+proposed,IMG_3050.jpg,dark_table_carpet,RM 50,RM 50,50,50,0.464
+proposed,IMG_3060.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.423
+proposed,IMG_3069.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.353
+proposed,IMG_3077.jpg,dark_table_carpet,RM 1,RM 1,1,1,0.187
+proposed,IMG_3091.jpg,dark_table_carpet,RM 10,RM 10,10,10,0.512
+proposed,IMG_3111.jpg,dark_table_carpet,RM 20,RM 20 + RM 20,20,40,0.544
+proposed,IMG_3123.jpg,dark_table_carpet,RM 100,RM 20 + RM 20,100,40,0.397
+proposed,IMG_3126.jpg,dark_table_carpet,RM 50 + RM 5,RM 5 + RM 50,55,55,0.734
+proposed,IMG_3129.jpg,dark_table_carpet,RM 5 + RM 50,RM 50 + RM 20,55,70,0.91
+proposed,IMG_3130.jpg,dark_table_carpet,RM 5 + RM 50,RM 50 + RM 5,55,55,0.97
+proposed,IMG_3169.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.539
+proposed,IMG_3170.jpg,dark_table_carpet,RM 10 + RM 20,RM 20 + RM 10 + RM 20,30,50,0.837
+proposed,IMG_3175.jpg,dark_table_carpet,RM 20 + RM 10,RM 10 + RM 20,30,30,0.828
+proposed,IMG_3177.jpg,dark_table_carpet,RM 20 + RM 10,RM 10 + RM 20,30,30,0.813
+proposed,IMG_3188.jpg,dark_table_carpet,RM 100,RM 100,100,100,0.71
+proposed,IMG_3190.jpg,dark_table_carpet,RM 100,RM 100,100,100,0.545
+proposed,IMG_3394.jpg,flower_painting,RM 1,RM 1,1,1,0.616
+proposed,IMG_3415.jpg,flower_painting,RM 50,RM 50 + RM 100,50,150,0.731
+proposed,IMG_3420.jpg,flower_painting,RM 1,RM 1,1,1,0.613
+proposed,IMG_3425.jpg,flower_painting,RM 1,RM 5,1,5,0.721
+proposed,IMG_3426.jpg,flower_painting,RM 1 + RM 50,RM 1 + RM 50,51,51,0.827
+proposed,IMG_3428.jpg,flower_painting,RM 1 + RM 50,RM 1 + RM 50,51,51,0.84
+proposed,IMG_3429.jpg,flower_painting,RM 50 + RM 1,RM 1 + RM 50,51,51,0.828
+proposed,IMG_3430.jpg,flower_painting,RM 100,RM 100,100,100,0.594
+proposed,IMG_3438.jpg,flower_painting,RM 50 + RM 100,RM 100 + RM 50,150,150,0.781
+proposed,IMG_3440.jpg,flower_painting,RM 50 + RM 100,RM 100 + RM 50,150,150,0.726
+proposed,IMG_3441.jpg,flower_painting,RM 100 + RM 50,RM 100 + RM 50,150,150,0.766
+proposed,IMG_3447.jpg,flower_painting,RM 20,RM 20,20,20,0.56
+proposed,IMG_3453.jpg,flower_painting,RM 10,RM 10,10,10,0.664
+proposed,IMG_3456.jpg,flower_painting,RM 20 + RM 10,RM 20 + RM 10,30,30,0.93
+proposed,IMG_3458.jpg,flower_painting,RM 20 + RM 10,RM 20 + RM 10,30,30,0.827
+proposed,IMG_3459.jpg,flower_painting,RM 20 + RM 10,RM 20 + RM 10,30,30,0.799
+proposed,IMG_3468.jpg,flower_painting,RM 50 + RM 5,RM 50 + RM 5,55,55,1.058
+proposed,IMG_3469.jpg,flower_painting,RM 5 + RM 50,RM 5 + RM 50,55,55,0.845
+proposed,IMG_3471.jpg,flower_painting,RM 50 + RM 5,RM 5 + RM 50,55,55,0.85
+proposed,IMG_3473.jpg,flower_painting,RM 5 + RM 50,RM 50 + RM 5,55,55,0.743
+proposed,IMG_3475.jpg,flower_painting,RM 50 + RM 5,RM 50 + RM 5,55,55,0.606
+proposed,IMG_3478.jpg,dark_table_carpet,RM 5,RM 5,5,5,0.595
+proposed,IMG_3481.jpg,dark_table_carpet,RM 20 + RM 10,RM 20 + RM 10,30,30,0.852
+proposed,IMG_3482.jpg,dark_table_carpet,RM 10 + RM 20,RM 20 + RM 10,30,30,0.869
+proposed,IMG_3555.jpg,supermarket,RM 100,RM 100,100,100,0.454
+proposed,IMG_3576.jpg,supermarket,RM 100,RM 100,100,100,0.52
+proposed,IMG_3583.jpg,supermarket,RM 50,RM 50,50,50,0.66
+proposed,IMG_3607.jpg,supermarket,RM 5,RM 5,5,5,0.546
+proposed,IMG_3639.jpg,supermarket,RM 1,RM 1,1,1,0.502
+proposed,IMG_3652.jpg,supermarket,RM 10,RM 10,10,10,0.368
+proposed,IMG_3660.jpg,supermarket,RM 20,RM 20,20,20,0.364
+proposed,IMG_3696.jpg,fur_rug,RM 100,RM 100,100,100,1.037
+proposed,IMG_3708.jpg,fur_rug,RM 100,RM 100,100,100,0.707
+proposed,IMG_3735.jpg,fur_rug,RM 1,RM 1,1,1,0.778
+proposed,IMG_3745.jpg,fur_rug,RM 50,RM 50,50,50,0.773
+proposed,IMG_3749.jpg,fur_rug,RM 1,RM 10,1,10,1.495
+proposed,IMG_3755.jpg,fur_rug,RM 1 + RM 50,RM 50 + RM 1 + RM 50,51,101,1.395
+proposed,IMG_3757.jpg,fur_rug,RM 50 + RM 1,RM 50,51,50,0.984
+proposed,IMG_3758.jpg,fur_rug,RM 50 + RM 1,RM 50 + RM 1,51,51,0.829
+proposed,IMG_3760.jpg,fur_rug,RM 50 + RM 100,RM 50 + RM 100 + RM 50,150,200,0.863
+proposed,IMG_3761.jpg,fur_rug,RM 100 + RM 50,RM 100 + RM 50,150,150,1.0
+proposed,IMG_3763.jpg,fur_rug,RM 100 + RM 50,RM 50 + RM 100,150,150,0.943
+proposed,IMG_3777.jpg,fur_rug,RM 20,RM 20 + RM 20,20,40,1.124
+proposed,IMG_3790.jpg,fur_rug,RM 10,RM 10,10,10,0.583
+proposed,IMG_3804.jpg,fur_rug,RM 20 + RM 10,RM 20 + RM 10 + RM 20,30,50,1.383
+proposed,IMG_3805.jpg,fur_rug,RM 10 + RM 20,RM 20 + RM 10,30,30,1.109
+proposed,IMG_3807.jpg,fur_rug,RM 10 + RM 20,RM 20 + RM 10 + RM 20,30,50,1.541
+proposed,IMG_3814.jpg,fur_rug,RM 5,RM 5,5,5,0.837
+proposed,IMG_3825.jpg,fur_rug,RM 5,RM 100,5,100,0.585
+proposed,IMG_3826.jpg,fur_rug,RM 5 + RM 50,RM 50 + RM 5,55,55,0.905
+proposed,IMG_3827.jpg,fur_rug,RM 50 + RM 5,RM 50 + RM 5,55,55,0.731
+proposed,IMG_3829.jpg,fur_rug,RM 50 + RM 5,RM 50 + RM 5,55,55,1.072
+proposed,IMG_3830.jpg,fur_rug,RM 5 + RM 50,RM 5 + RM 50,55,55,1.101
+proposed,IMG_3833.jpg,fur_rug,RM 50 + RM 5,RM 50 + RM 20,55,70,0.925
+proposed,IMG_4751.jpg,cafe,RM 20 + RM 5,RM 20,25,20,0.621
+proposed,IMG_4754.jpg,cafe,RM 20 + RM 5 + RM 10,RM 20,35,20,0.663
+proposed,IMG_4759.jpg,cafe,RM 10 + RM 5,RM 10 + RM 5,15,15,0.902
+proposed,IMG_4762.jpg,cafe,RM 1,,1,0,0.402
+proposed,IMG_4765.jpg,cafe,RM 5,RM 5,5,5,0.651
+proposed,IMG_4962.jpg,bedroom,RM 100,RM 100,100,100,0.308
+proposed,IMG_4989.jpg,bedroom,RM 50,RM 20,50,20,0.413
+proposed,IMG_5002.jpg,bedroom,RM 10,RM 20,10,20,0.238
+proposed,IMG_5014.jpg,bedroom,RM 20,RM 20,20,20,0.237
+proposed,IMG_5025.jpg,bedroom,RM 1,RM 1,1,1,0.262
+proposed,IMG_5039.jpg,bedroom,RM 5,RM 5,5,5,0.271
+proposed,IMG_5041.jpg,bedroom,RM 20 + RM 10,RM 20 + RM 10,30,30,0.54
+proposed,IMG_5042.jpg,bedroom,RM 10 + RM 20,RM 20 + RM 10,30,30,0.583
+proposed,IMG_5060.jpg,bedroom,RM 100,RM 100,100,100,0.41
+proposed,IMG_5071.jpg,bedroom,RM 100,RM 100,100,100,0.29
+proposed,IMG_5107.jpg,bedroom,RM 1,RM 1,1,1,0.424
+proposed,IMG_5333.jpg,roadside,RM 1,RM 1,1,1,0.826
+proposed,IMG_5342.jpg,roadside,RM 20,RM 20,20,20,0.308
+proposed,IMG_5353.jpg,roadside,RM 50,RM 50,50,50,0.572
+proposed,IMG_5362.jpg,riverside_lawn,RM 100,RM 100,100,100,1.586
+proposed,IMG_5367.jpg,riverside_lawn,RM 100,RM 100,100,100,0.812
+proposed,IMG_5391.jpg,riverside_lawn,RM 20,RM 20,20,20,0.289
+proposed,IMG_5409.jpg,riverside_lawn,RM 100 + RM 20,RM 20 + RM 100,120,120,0.743
+proposed,IMG_5412.jpg,riverside_lawn,RM 20,RM 20,20,20,0.238
+proposed,IMG_5428.jpg,riverside_lawn,RM 10,RM 10,10,10,0.253
+proposed,IMG_5437.jpg,riverside_lawn,RM 1,RM 1,1,1,0.479
+proposed,IMG_5445.jpg,riverside_lawn,RM 1,RM 1,1,1,0.745
+proposed,IMG_5446.jpg,riverside_lawn,RM 5,RM 5,5,5,0.73
+proposed,IMG_5910.jpg,food_court,RM 20,RM 20,20,20,0.259
+proposed,IMG_5951.jpg,food_court,RM 1,RM 1,1,1,0.254
+proposed,IMG_5959.jpg,food_court,RM 100,RM 100,100,100,0.233
+proposed,IMG_5978.jpg,food_court,RM 5,RM 5,5,5,0.302
+proposed,IMG_5985.jpg,food_court,RM 5,RM 5,5,5,0.321
+proposed,IMG_5990.jpg,food_court,RM 10,RM 10,10,10,0.313
+proposed,IMG_6009.jpg,food_court,RM 20,RM 20,20,20,0.242
+proposed,IMG_6015.jpg,food_court,RM 100,RM 100,100,100,0.315
+proposed,IMG_6055.jpg,blue_chairs,RM 10,RM 10,10,10,0.47
+proposed,IMG_6068.jpg,blue_chairs,RM 10,RM 10,10,10,0.423
+proposed,IMG_6076.jpg,blue_chairs,RM 100,RM 100,100,100,0.452
+proposed,IMG_6092.jpg,blue_chairs,RM 20,RM 20,20,20,0.299
+proposed,IMG_6103.jpg,blue_chairs,RM 5,RM 5,5,5,0.369
+proposed,IMG_6116.jpg,blue_chairs,RM 1,RM 1,1,1,0.324
+proposed,IMG_6121.jpg,blue_chairs,RM 1,RM 1,1,1,0.423
+proposed,IMG_6128.jpg,patterned_floor,RM 1,RM 1,1,1,0.335
+proposed,IMG_6180.jpg,patterned_floor,RM 100,RM 100,100,100,0.495
+proposed,IMG_6206.jpg,patterned_floor,RM 50,RM 50,50,50,0.512
+proposed,IMG_6348.jpg,patterned_floor,RM 50,RM 50,50,50,0.392
+proposed,IMG_6662.jpg,car_interior,RM 100,RM 100,100,100,0.457
+proposed,IMG_6682.jpg,car_interior,RM 100,RM 100,100,100,0.466
+proposed,IMG_6694.jpg,car_interior,RM 20,RM 20,20,20,0.401
+proposed,IMG_6699.jpg,car_interior,RM 20,RM 20,20,20,0.59
+proposed,IMG_6716.jpg,car_interior,RM 10,RM 10 + RM 10,10,20,0.739
+proposed,IMG_6734.jpg,car_interior,RM 10,RM 10,10,10,0.562
+proposed,IMG_6760.jpg,car_interior,RM 5,RM 5,5,5,0.636
+proposed,IMG_6774.jpg,car_interior,RM 1,RM 1,1,1,0.531
+proposed,IMG_6780.jpg,car_interior,RM 1,RM 1,1,1,0.348
+proposed,IMG_6803.jpg,sofa,RM 100,RM 100,100,100,0.382
+proposed,IMG_6819.jpg,sofa,RM 100,RM 100,100,100,0.501
+proposed,IMG_6834.jpg,sofa,RM 1,RM 1,1,1,0.326
+proposed,IMG_6847.jpg,sofa,RM 1,RM 1 + RM 5,1,6,0.294
+proposed,IMG_6863.jpg,sofa,RM 5,RM 5,5,5,0.21
+proposed,IMG_6900.jpg,sofa,RM 20,RM 20,20,20,0.233
+proposed,IMG_6912.jpg,sofa,RM 10,RM 10,10,10,0.299
+proposed,IMG_6918.jpg,sofa,RM 10,RM 10 + RM 10,10,20,0.469
+proposed,IMG_6930.jpg,sofa,RM 50,RM 50,50,50,0.333
+proposed,IMG_6960.jpg,sofa,RM 50,RM 50,50,50,0.365
+proposed,IMG_7209.jpg,car_interior,RM 50,RM 50,50,50,0.277
+proposed,IMG_7246.jpg,car_interior,RM 50,RM 50,50,50,0.465
+proposed,IMG_7260.jpg,car_interior,RM 10,RM 10,10,10,0.569
+proposed,IMG_7274.jpg,car_interior,RM 10,RM 10 + RM 10,10,20,0.792
+proposed,IMG_7287.jpg,car_interior,RM 50,RM 50,50,50,0.455
+proposed,IMG_7296.jpg,car_interior,RM 20,RM 20,20,20,0.345
+proposed,IMG_7320.jpg,car_interior,RM 5,RM 5,5,5,0.341
+proposed,IMG_7325.jpg,car_interior,RM 5,RM 5,5,5,0.214
+proposed,IMG_7345.jpg,car_interior,RM 5,RM 5,5,5,0.343
+proposed,IMG_7360.jpg,car_interior,RM 5,RM 5,5,5,0.555
+proposed,IMG_7374.jpg,car_interior,RM 1,RM 1,1,1,0.516
+proposed,IMG_7383.jpg,car_interior,RM 1,RM 1,1,1,0.723
+proposed,IMG_7385.jpg,car_interior,RM 1,,1,0,0.297
+proposed,IMG_7419.jpg,car_interior,RM 100,RM 100,100,100,1.432
+proposed,IMG_7430.jpg,car_interior,RM 100,RM 100,100,100,0.403
+proposed,IMG_7439.jpg,car_interior,RM 100,RM 100 + RM 1,100,101,0.817
+proposed,IMG_7456.jpg,parking_shed,RM 5,RM 5,5,5,0.729
+proposed,IMG_7506.jpg,parking_shed,RM 1,RM 1,1,1,0.339
+proposed,IMG_7515.jpg,parking_shed,RM 1,RM 20 + RM 1,1,21,0.375
+proposed,IMG_7524.jpg,parking_shed,RM 1,RM 1,1,1,0.255
+proposed,IMG_7536.jpg,parking_shed,RM 20,RM 20,20,20,0.198
+proposed,IMG_7553.jpg,parking_shed,RM 20,RM 20,20,20,1.053
+proposed,IMG_7558.jpg,parking_shed,RM 10,RM 10,10,10,0.748
+proposed,IMG_7577.jpg,parking_shed,RM 10,RM 10,10,10,0.302
+proposed,IMG_7653.jpg,dining_table,RM 20,,20,0,0.426
+proposed,IMG_7674.jpg,dining_table,RM 20,RM 20,20,20,0.386
+proposed,IMG_7681.jpg,dining_table,RM 20,RM 20,20,20,0.372
+proposed,IMG_7704.jpg,dining_table,RM 10,RM 10,10,10,0.535
+proposed,IMG_7720.jpg,dining_table,RM 100,RM 100,100,100,0.489
+proposed,IMG_7738.jpg,dining_table,RM 100,RM 100,100,100,0.588
+proposed,IMG_7775.jpg,dining_table,RM 1,RM 1,1,1,0.627
+proposed,IMG_7789.jpg,dining_table,RM 1,RM 1,1,1,0.672
+proposed,IMG_7794.jpg,dining_table,RM 1,,1,0,0.442
+proposed,IMG_7815.jpg,dining_table,RM 5,RM 5,5,5,0.371
+proposed,IMG_7824.jpg,dining_table,RM 5,RM 5,5,5,0.463
+proposed,IMG_7837.jpg,dining_table,RM 5,RM 5,5,5,0.466
+proposed,IMG_7863.jpg,car_park,RM 50,RM 50,50,50,0.376
+proposed,IMG_7876.jpg,car_park,RM 20,RM 20,20,20,0.299
+proposed,IMG_7901.jpg,car_park,RM 10,RM 10,10,10,0.255
+proposed,IMG_7903.jpg,car_park,RM 10,RM 10,10,10,0.27
+proposed,IMG_7919.jpg,car_park,RM 100,RM 100,100,100,0.448
+proposed,IMG_7931.jpg,car_park,RM 100,RM 100,100,100,0.486
+proposed,IMG_7939.jpg,car_park,RM 100,RM 100,100,100,1.383
+proposed,IMG_7956.jpg,car_park,RM 1,RM 1 + RM 10,1,11,0.598
+proposed,IMG_7966.jpg,car_park,RM 1,RM 1,1,1,0.394
+proposed,IMG_8312.jpg,living_room,RM 20,RM 20,20,20,0.345
+proposed,IMG_8322.jpg,living_room,RM 20,RM 20,20,20,0.375
+proposed,IMG_8326.jpg,living_room,RM 5,RM 5,5,5,0.274
+proposed,IMG_8333.jpg,living_room,RM 100,RM 100,100,100,0.411
+proposed,IMG_8352.jpg,dressing_table,RM 10,RM 10,10,10,0.45
+proposed,IMG_8367.jpg,dressing_table,RM 10,RM 10,10,10,0.289
+proposed,IMG_8396.jpg,picnic_blanket,RM 50,RM 50,50,50,0.388
+proposed,IMG_8417.jpg,picnic_blanket,RM 5,RM 5,5,5,0.433
+proposed,IMG_8434.jpg,picnic_blanket,RM 20,RM 20,20,20,0.298
+proposed,IMG_8460.jpg,picnic_blanket,RM 100,RM 100,100,100,0.277
+proposed,IMG_8465.jpg,picnic_blanket,RM 1,RM 1,1,1,0.696
+proposed,IMG_8474.jpg,picnic_blanket,RM 1,RM 1,1,1,0.481
+proposed,IMG_8479.jpg,picnic_blanket,RM 1,,1,0,0.221
