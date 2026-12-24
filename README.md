@@ -26,7 +26,7 @@ The baseline matches ORB keypoints to the same references, fits a homography and
 | `banknote_300/` | 300 photos with labels, in tuning, validation and test folders |
 | `figures/` | Tables and figures, written by the notebook |
 | `settings.json` | Settings chosen by the notebook, read by `live_demo.py` |
-| `screenshots/` | Screenshots of the code running |
+| `screenshots/` | 01 to 09: the outputs saved in `banknote_detection.ipynb` from our run on 24 December 2026. 10: the live camera |
 
 ## Install
 
