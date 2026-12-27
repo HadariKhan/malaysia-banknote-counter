@@ -2,7 +2,7 @@
 
 CSC3014 Computer Vision, Part II. Lecturer: Dr Imad Gohar
 
-Group: Abdul Hadari Kan (23092901), Orna Adrianna Samford (23069008), Em Yu Qian (23097322)
+Group: Abdul Hadari Khan (23092901), Orna Adrianna Samford (23069008), Em Yu Qian (23097322)
 
 The program finds every Malaysian banknote in a photo, recognises its value (RM1 to RM100), counts the notes and adds up the total. It uses classical computer vision only (OpenCV): no training and no graphics card.
 
@@ -15,6 +15,21 @@ The program finds every Malaysian banknote in a photo, recognises its value (RM1
 5. Remove the keypoints of the note that was found and search again (up to four notes).
 
 The baseline matches ORB keypoints to the same references, fits a homography and returns the single best match.
+
+## What we changed
+
+SIFT, RANSAC, GrabCut and colour histograms are known methods. Our contribution is how we combine them. The baseline is ORB matching that returns one note per photo.
+
+| Change | What it adds | F1-score without it |
+|---|---|---|
+| SIFT instead of ORB | Finds more notes | 0.745 |
+| References for the back of the notes | Recognises notes that show their back | 0.651 |
+| GrabCut outline of each reference | Tighter boxes around the notes | 0.606 |
+| HSV colour check | Chooses the right value more often | 0.823 |
+| Geometric check | Rejects impossible shapes | 0.791 |
+| Remove the found note and search again | Counts several notes in one photo | 0.765 |
+
+The full method has an F1-score of 0.843. Each row changes one part and keeps the rest (section 7 of the notebook).
 
 ## Files
 
