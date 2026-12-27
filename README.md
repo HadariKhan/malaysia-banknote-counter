@@ -6,6 +6,8 @@ Group: Abdul Hadari Khan (23092901), Orna Adrianna Samford (23069008), Em Yu Qia
 
 The program finds every Malaysian banknote in a photo, recognises its value (RM1 to RM100), counts the notes and adds up the total. It uses classical computer vision only (OpenCV): no training and no graphics card.
 
+Demo video: https://youtu.be/cNkHnBRLgRU
+
 ## How it works
 
 1. Detect SIFT keypoints in the photo and match them to 34 reference notes (front and back of every value).
